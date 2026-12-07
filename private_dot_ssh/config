@@ -2,10 +2,10 @@ Host testshare
   Hostname 10.69.0.200
   User homeadmin
   IdentityFile ~/.ssh/id_ed25519
-Host pegaprox
-  Hostname 10.69.0.176
+Host dhp
+  Hostname dockhand-prod 
   User homeadmin
-  IdentityFile ~/.ssh/github
+  IdentityFile ~/.ssh/id_ed25519
   AddKeysToAgent yes
 
 Host github.com
