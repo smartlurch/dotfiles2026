@@ -1,0 +1,5 @@
+.config/opencode/opencode.json
+.config/opencode/service.json
+.config/opencode/**/node_modules
+.config/opencode/node_modules
+.config/opencode/skills/ponytail*

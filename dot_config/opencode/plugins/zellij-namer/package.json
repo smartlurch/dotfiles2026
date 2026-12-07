@@ -1,0 +1,15 @@
+{
+  "name": "zellij-namer",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "dependencies": {
+    "@opencode/plugin": "^2.2.7",
+    "opencode-zellij-namer": "^1.1.3"
+  }
+}
