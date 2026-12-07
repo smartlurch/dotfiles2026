@@ -1,0 +1,33 @@
+{
+  "dmsWindowsFloatingSeeded": [
+    "niri"
+  ],
+  "configVersion": 42,
+  "popupTransparency": 0,
+  "blurForegroundLayers": true,
+  "blurBorderEnabled": true,
+  "blurEnabled": true,
+  "blurBorderSeeded": true,
+  "builtInPluginSettings": {
+    "dms_qr_generator": {
+      "trigger": "qrg"
+    },
+    "dms_power": {
+      "trigger": "pw"
+    },
+    "dms_clipboard_search": {
+      "trigger": "cb"
+    },
+    "dms_settings_search": {
+      "trigger": "?"
+    }
+  },
+  "m3ElevationEnabled": false,
+  "enableFprint": true,
+  "greeterEnableFprint": true,
+  "currentThemeName": "dynamic",
+  "currentThemeCategory": "dynamic",
+  "matugenSpec": "2021",
+  "matugenScheme": "scheme-tonal-spot",
+  "wallpaperBackgroundColorMode": "black"
+}
